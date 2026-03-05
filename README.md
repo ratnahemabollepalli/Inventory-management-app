@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # grocery_inventory_new
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Inventory-management-app
+>>>>>>> 65e33fc55a840d481f212f5ddb8851c94c9bd3f9
